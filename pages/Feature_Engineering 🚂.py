@@ -19,6 +19,7 @@ st.markdown("""
             - This suggests that the engineered features are not overfitting to the training data
 - `Naive vs Validation Values`
     - The Naive and Validation datasets show high disimilarity (t-statistic: 10.86, p-value: 1.24e-09)
+    - This indicates that the Validation set is distictly larger than the Naive set, indicating that the engineered features improve the model's performance at predicting `MedHouseVal`
 """)
 
 st.markdown("-----")
