@@ -15,8 +15,8 @@ with col1.container(horizontal_alignment="distribute", gap="small"):
     st.subheader("Welcome to my professional portfolio!👋", divider=True)
 
     st.markdown("""
-    Hello! I'm Andrew Thomas, a Machine Learning and Data Scientist with a passion for deep learning and generative AI. 
-    With a strong foundation in the Sciences, and hands-on experience in Python programming, I specialize in building innovative AI solutions that drive real-world impact.
+    Hello! I'm Andrew Thomas, \nMachine Learning Engineer and Data Scientist with a passion for Deep Learning, Genetic Algorithms, and Computer Vision. 
+    I have a strong foundation in the Hard Sciences, and hands-on experience in Python programming, I specialize in building innovative AI solutions that drive real-world impact.
     """, 
     width="content")
 

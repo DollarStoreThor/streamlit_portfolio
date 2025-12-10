@@ -3,7 +3,7 @@ import streamlit as st
 st.markdown("""# ***Project Goals:*** 
 1. Improve Model Performance ***Soley*** with Feature Engineering on the `California House Prices` Dataset
 2. Compare the Naive, Engineered, and Validation datasets on a linear regression model, predicting `MedHouseVal`. 
-3. Achieve greater model performance on the engineered and validation datasets compared to the original, while ensuring not to `overfit` or introduce `dataleakage`
+3. Achieve greater model performance on the engineered and validation datasets compared to the original, while ensuring not to `overfit` or introduce `data leakage`
 4. Keep the final models' `inputs` as simple as possible
 5. Use no outside information. ***(Only use data that we are given or derived from the inital data)***
 """)
@@ -15,7 +15,10 @@ st.markdown("""
 - `10x Cross Validation R2 scores`
     - Naive Model performace has high variance
     - While the Engineered (Training) Dataset shows Decreased Variance and Increased R2 Scores
-    - The Engineered and Validation Datasets also display high similarity (p-value of )
+    - The Engineered and Validation Datasets also display high similarity (t-statistic: -0.29, p-value: 0.77)
+            - This suggests that the engineered features are not overfitting to the training data
+- `Naive vs Validation Values`
+    - The Naive and Validation datasets show high disimilarity (t-statistic: 10.86, p-value: 1.24e-09)
 """)
 
 st.markdown("-----")
